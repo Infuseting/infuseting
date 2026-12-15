@@ -32,7 +32,6 @@ I build end-to-end software across **desktop (Rust/Tauri)**, **full-stack web (T
 
 ### Open-Source Contributions
 
-- **[LocEvasion/website](https://github.com/LocEvasion/website)** (`Next.js · TypeScript`) — 6 merged PRs (API migration, auth, admin portal, fleet auto-sync, CI/CD cleanup).
 - **[AntoninHuaut/EtuEDT-Back](https://github.com/AntoninHuaut/EtuEDT-Back)** (`Go`) — Merged [PR #18](https://github.com/AntoninHuaut/EtuEDT-Back/pull/18) (new API routes & cron job updates).
 - **[AntoninHuaut/EtuEDT-Front](https://github.com/AntoninHuaut/EtuEDT-Front)** (`Vue`) — Merged [PR #6](https://github.com/AntoninHuaut/EtuEDT-Front/pull/6) (contributors & integrations API).
 - **[janhq/jan](https://github.com/janhq/jan)** (`TypeScript`) — Submitted PRs on search modal, MCP hub, TTS UI, and French i18n.
