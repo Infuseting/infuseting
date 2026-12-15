@@ -26,7 +26,6 @@ I build end-to-end software across **desktop (Rust/Tauri)**, **full-stack web (T
 - **Systems & Low-Level:** C99 algorithms & memory management (`Labyrinthe`), experimental Rust tooling (`FAGA`), and custom Go server modifications (`Navidrome-Modified`).
 - **Backend & Security:** Spring Boot REST API with WebAuthn passkey entities (`SynqkroAPI`), plus self-hosted multi-VM Proxmox infrastructure (Docker, Traefik reverse proxy, Authelia OIDC/2FA, CrowdSec WAF/bouncers, Stalwart SPF/DKIM/DMARC mail, Snapp OIDC short-linker, and automated encrypted backups).
 - **Mobile & Applied Cryptography:** Native Android apps in Kotlin (`YCallMe`, `Readymapeo-Android`) and Flutter/Dart experiments including post-quantum messaging (`Krypt` with Kyber/Dilithium concepts) and schedule tools (`EDTApp-Dart`).
-- **Automation & Bots:** Python and Node.js tooling/bots (`Jarvis`, `launched-bot`, `BetterTicket`).
 
 ---
 
