@@ -1,32 +1,42 @@
-# Arthur Serre (`Infuseting`)
+# Arthur SERRET (`Infuseting`)
 
-**CS, Payment Systems & Cybersecurity Engineering Student** · Apprentice @ **Sopra Steria**  
-Focused on **systems programming (Rust)**, **secure full-stack architecture (TypeScript)**, and **self-hosted infrastructure**.
+**Engineering Student** · Apprentice @ **Sopra Steria**  
+I build end-to-end software across **desktop (Rust/Tauri)**, **full-stack web (TypeScript/Next.js)**, **backend APIs (Go, Java/Spring Boot)**, **mobile (Kotlin/Flutter)**, and **self-hosted infrastructure**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/infuseting)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=firefox&logoColor=white)](https://github.com/Infuseting/Portfolio)
 
 ---
 
-### Featured Projects
+### Featured Public Projects
 
-- **[launched](https://github.com/Infuseting/launched)** — Cross-platform desktop launcher built with **Rust (Tauri)** and **React / TypeScript**. Implements local secret handling, integrity checks, SFTP synchronization, and automated CI builds.
-- **[launched-site](https://github.com/Infuseting/launched-site)** — Full-stack platform built with **Next.js, TypeScript, Prisma & PostgreSQL**, featuring Discord OAuth2, RBAC session management, and automated SFTP provisioning.
-- **[Portfolio](https://github.com/Infuseting/Portfolio)** — Personal engineering portfolio built with **Astro**.
-
----
-
-### Selected Open-Source Contributions
-
-- **[AntoninHuaut/EtuEDT-Back](https://github.com/AntoninHuaut/EtuEDT-Back)** (`Go`) — Merged [PR #18](https://github.com/AntoninHuaut/EtuEDT-Back/pull/18): added API routes and refactored cron jobs.
-- **[AntoninHuaut/EtuEDT-Front](https://github.com/AntoninHuaut/EtuEDT-Front)** (`Vue`) — Merged [PR #6](https://github.com/AntoninHuaut/EtuEDT-Front/pull/6): contributors & integrations API support.
-- **[LocEvasion/website](https://github.com/LocEvasion/website)** (`Next.js / TypeScript`) — 6 merged PRs covering API migration, authentication, admin portal, fleet auto-sync, and CI/CD deduplication.
-- **[janhq/jan](https://github.com/janhq/jan)** (`TypeScript`) — Submitted PRs on search modal, MCP hub integration, TTS UI, and i18n.
+- **[launched](https://github.com/Infuseting/launched)** (`Rust · Tauri · React · TypeScript`)  
+  Cross-platform desktop launcher with local credential storage, SFTP file synchronization, automated builds (CI), and desktop IPC architecture.
+- **[launched-site](https://github.com/Infuseting/launched-site)** (`Next.js · TypeScript · Prisma · PostgreSQL`)  
+  Full-stack web platform handling Discord OAuth2 authentication, role-based session management, and automated SFTP provisioning.
+- **[Portfolio](https://github.com/Infuseting/Portfolio)** (`Astro · TypeScript`)  
+  Personal engineering portfolio showcasing projects and technical background.
 
 ---
 
-### Core Stack
+### What I Also Build (Private & University Projects)
 
-- **Languages:** Rust · TypeScript · Go · C · Java · Python
-- **Backend & Web:** Next.js · Node.js · PostgreSQL · Prisma · Docker
-- **Security & Infra:** Linux (Debian/Proxmox) · Traefik · Authelia (OIDC/2FA) · CrowdSec · CI/CD (GitHub Actions)
+- **Systems & Low-Level:** C99 algorithms & memory management (`Labyrinthe`), experimental Rust tooling (`FAGA`), and custom Go server modifications (`Navidrome-Modified`).
+- **Backend & Security:** Spring Boot REST API with WebAuthn passkey entities (`SynqkroAPI`), plus self-hosted multi-VM Proxmox infrastructure (Docker, Traefik reverse proxy, Authelia OIDC/2FA, CrowdSec WAF/bouncers, automated encrypted backups).
+- **Mobile & Applied Cryptography:** Native Android apps in Kotlin (`YCallMe`, `Readymapeo-Android`) and Flutter/Dart experiments including post-quantum messaging (`Krypt` with Kyber/Dilithium concepts) and schedule tools (`EDTApp-Dart`).
+---
+
+### Open-Source Contributions
+
+- **[LocEvasion/website](https://github.com/LocEvasion/website)** (`Next.js · TypeScript`) — 6 merged PRs (API migration, auth, admin portal, fleet auto-sync, CI/CD cleanup).
+- **[AntoninHuaut/EtuEDT-Back](https://github.com/AntoninHuaut/EtuEDT-Back)** (`Go`) — Merged [PR #18](https://github.com/AntoninHuaut/EtuEDT-Back/pull/18) (new API routes & cron job updates).
+- **[AntoninHuaut/EtuEDT-Front](https://github.com/AntoninHuaut/EtuEDT-Front)** (`Vue`) — Merged [PR #6](https://github.com/AntoninHuaut/EtuEDT-Front/pull/6) (contributors & integrations API).
+- **[janhq/jan](https://github.com/janhq/jan)** (`TypeScript`) — Submitted PRs on search modal, MCP hub, TTS UI, and French i18n.
+
+---
+
+### Tech Stack
+
+- **Systems & Backend:** Rust · Go · C · Java · Python · Node.js
+- **Frontend & Mobile:** TypeScript · React · Next.js · Astro · Vue · Kotlin (Android) · Dart (Flutter)
+- **Data & Infra:** PostgreSQL · Prisma · SQLite · MongoDB · Docker · Linux · Proxmox · Traefik · GitHub Actions
