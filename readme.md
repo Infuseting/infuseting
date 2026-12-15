@@ -1,6 +1,6 @@
 # Arthur SERRET (`Infuseting`)
 
-**Engineering Student** · Apprentice @ **Sopra Steria**  
+**Engineering Student** · Apprentice @ **Sopra Steria** @ **ENSICAEN** 
 I build end-to-end software across **desktop (Rust/Tauri)**, **full-stack web (TypeScript/Next.js)**, **backend APIs (Go, Java/Spring Boot)**, **mobile (Kotlin/Flutter)**, and **self-hosted infrastructure**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthur-serret/)
