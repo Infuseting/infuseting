@@ -3,8 +3,8 @@
 **Engineering Student** · Apprentice @ **Sopra Steria**  
 I build end-to-end software across **desktop (Rust/Tauri)**, **full-stack web (TypeScript/Next.js)**, **backend APIs (Go, Java/Spring Boot)**, **mobile (Kotlin/Flutter)**, and **self-hosted infrastructure**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/infuseting)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=firefox&logoColor=white)](https://github.com/Infuseting/Portfolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthur-serret/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=firefox&logoColor=white)](https://infuseting.fr)
 
 ---
 
