@@ -19,7 +19,8 @@ I build end-to-end software across **desktop (Rust/Tauri)**, **full-stack web (T
   Architecture documentation, ADRs, threat model, and encrypted 3-2-1 disaster recovery design for a multi-VM self-hosted infrastructure.
 - **[Portfolio](https://github.com/Infuseting/Portfolio)** (`Astro · React · TypeScript`)  
   Bilingual engineering portfolio ([infuseting.fr](https://infuseting.fr)) with MDX case studies, Mermaid diagrams, and live GitHub/Gitea/LeetCode telemetry APIs.
-
+- **[Horizon](https://git.infuseting.fr/Infuseting/Horizon)** (`Java · OpenGL 4.6 · GLSL · LZ4 · Gradle`)  
+  GPU-driven Minecraft LOD rendering engine featuring compute shaders (Hi-Z culling & binary greedy meshing), 64-bit packed quads, custom LZ4 region storage, and multi-version Fabric/Forge/NeoForge builds via Stonecutter.
 ---
 
 ### What I Also Build (Private & University Projects)
